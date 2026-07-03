@@ -19,7 +19,7 @@ st.set_page_config(
     layout="wide"
 )
 
-st.title("Reconocimiento de Dígitos con PCA, K-Means y SVM - Robi Williams Mejia 201910044767")
+st.title("Reconocimiento de Dígitos con PCA, K-Means y SVM - Robi Williams Mejia 20191004767")
 
 st.write(
     """
